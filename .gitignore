@@ -1,0 +1,47 @@
+__pycache__
+.ipynb_checkpoints
+build
+dist
+*.egg-info
+.coverage
+.pytest_cache
+htmlcov
+packaging
+<<<<<<< .gitignore
+.env
+.DS_Store
+
+# venvStuff
+bin/
+env/
+lib*/
+lib64
+pyvenv.cfg
+#Vscode stuff
+.vscode
+
+/data
+/workflow
+*/.configurations
+*.ipynb
+
+# test data
+Makefile
+
+#terraform stuff
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+.terraformrc
+terraform.rc
+crash.log%
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraform.lock.hcl
+terraform.tfstate.d/
+
+#packer
+output-*
+packer_cache
